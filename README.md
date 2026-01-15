@@ -5,6 +5,13 @@ This project demonstrates controlled loading states, smooth transitions, and cle
 
 ---
 
+## 🔗 Live Demo
+
+👉 **Live Project:**  
+https://bhavanish-mantri.github.io/Image_based_loader_for_page/
+
+---
+
 ## 📌 Project Overview
 
 This project implements a **blur-based loading screen** that:
@@ -49,36 +56,39 @@ project
 
 ---
 
-## ⚙️ How It Works (Logic Flow)
+## ⚙️ How It Works
 
-1. Loader screen is displayed on page load  
-2. Loading percentage updates visually  
+1. Loader screen is shown immediately on page load  
+2. Loading percentage updates dynamically  
 3. Background blur decreases progressively  
-4. Once loading completes:
+4. After loading completes:
    - Loader fades out
-   - Loader is removed from DOM
-   - Landing page content becomes visible
+   - Loader is removed from the DOM
+   - Landing page becomes visible  
 
-This ensures the user never sees an incomplete UI.
-
----
-
-
-## 🛠️ Possible Improvements
-
-- 🔹 Replace simulated loading with real asset tracking  
-- 🔹 Add “Skip Intro” button  
-- 🔹 Store visit state using `localStorage`  
-- 🔹 Make loader reusable as a JS module  
-- 🔹 Improve mobile responsiveness  
+This prevents users from seeing partially loaded content.
 
 ---
 
+## 🚧 Project Status & Future Scope
 
-## 📚 Learning Outcome
+🔹 **Current Status:**  
+The landing page UI is intentionally minimal and serves as a placeholder to demonstrate the loader and transition logic.
 
-This project goes beyond a visual effect and demonstrates:
-> How to control **when** and **how** a webpage becomes visible based on loading state.
+🔹 **Future Enhancements (Planned):**
+- Full multi-section landing page (About, Services, Contact)
+- Real asset-based loading instead of simulated progress
+- Navigation bar and smooth scrolling
+- Responsive layout for mobile and tablets
+- Skip-intro option for returning users
+
+> The goal is to evolve this into a **fully functional website** while keeping the loader logic reusable.
+
+---
+
+## 🧑‍💻 Author
+
+Developed as a frontend learning project focused on animation control, loading strategies, and clean UI transitions.
 
 ---
 
